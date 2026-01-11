@@ -14,9 +14,9 @@ function Home({ onLogin, usuario }) {
   const [showLogin, setShowLogin] = useState(false);
   
   const team = [
-    { name: 'Fernanda Dantas', role: 'Full Stack ChatGPT', img: nandamcdonaldsImg, github: 'https://github.com/fernanddadantasm' },
-    { name: 'Sara Melo', role: 'Full Stack Gemini', img: saramcdonaldsImg, github: 'https://github.com/sahmlo' },
-    { name: 'Victor Sobral', role: 'Full Stack Claude', img: victormcdonaldsImg, github: 'https://github.com/v21sobral' }
+    { name: 'Fernanda Dantas', role: 'Full Stack usando ChatGPT', img: nandamcdonaldsImg, github: 'https://github.com/fernanddadantasm' },
+    { name: 'Sara Melo', role: 'Full Stack usando Gemini', img: saramcdonaldsImg, github: 'https://github.com/sahmlo' },
+    { name: 'Victor Sobral', role: 'Full Stack usando Claude', img: victormcdonaldsImg, github: 'https://github.com/v21sobral' }
   ];
 
   return (
