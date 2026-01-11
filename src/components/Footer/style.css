@@ -1,0 +1,29 @@
+/* Frontend\src\components\Footer\style.css */
+
+.footer {
+  background: linear-gradient(180deg, rgb(141, 0, 0), #f8d300);
+  color: black;
+  padding: 2rem 0;
+  margin-top: 2rem;
+}
+
+.footer_wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+
+.copy {
+  margin-top: 0;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.footer .brand {
+  font-weight: 700;
+  color: var(--primary-yellow);
+}

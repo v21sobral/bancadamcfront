@@ -1,0 +1,21 @@
+/* App global tweaks */
+
+main {
+  min-height: calc(100vh - 120px);
+  margin: 0;
+  padding: 0;
+}
+
+.logo {
+  height: 64px;
+  padding: 8px;
+  transition: filter 200ms ease;
+}
+
+.card {
+  padding: 1.25rem;
+}
+
+.read-the-docs {
+  color: #666;
+}
