@@ -18,6 +18,8 @@ function App() {
     return u ? JSON.parse(u) : null;
   });
 
+  const baseUrl = 'https://bancadamcback-k2gx.vercel.app';
+
   const handleLogin = (token, usuario) => {
     setToken(token);
     setUsuario(usuario);
